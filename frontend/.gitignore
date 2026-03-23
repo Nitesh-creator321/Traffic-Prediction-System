@@ -75,3 +75,4 @@ Thumbs.db
 .cache/
 coverage/
 temp/
+ml-models/saved_models/
