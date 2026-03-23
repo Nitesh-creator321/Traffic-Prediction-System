@@ -1,0 +1,77 @@
+# ==============================
+# Logs
+# ==============================
+
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==============================
+# Node / Frontend (Vite)
+# ==============================
+
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ==============================
+# Python
+# ==============================
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# ==============================
+# Environment Variables
+# ==============================
+
+.env
+.env.*
+*.env
+
+# ==============================
+# Machine Learning / Models (optional)
+# ==============================
+
+# Uncomment below if models are large and not needed in Git
+# *.pkl
+# *.pth
+# *.h5
+
+# ==============================
+# OS / System Files
+# ==============================
+
+.DS_Store
+Thumbs.db
+
+# ==============================
+# IDE / Editor
+# ==============================
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==============================
+# Build / Cache
+# ==============================
+
+.cache/
+coverage/
+temp/

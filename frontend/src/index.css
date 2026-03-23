@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-slate-900 bg-white;
+    font-family: 'Inter', sans-serif;
+    /* Soft professional slate gradient background */
+    background-image: radial-gradient(circle at 15% 50%, rgba(0, 0, 0, 0.02), transparent 35%),
+                      radial-gradient(circle at 85% 30%, rgba(0, 0, 0, 0.01), transparent 35%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  /* Premium Glassmorphism Cards */
+  .glass-card {
+    @apply bg-white/40 backdrop-blur-xl border border-slate-200/60 rounded-2xl shadow-2xl relative overflow-hidden transition-all duration-500 hover:border-slate-300 hover:bg-white/60;
+  }
+  
+  /* Input Fields */
+  .premium-input {
+    @apply w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300;
+  }
+  
+  /* Buttons */
+  .premium-btn {
+    @apply w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-semibold rounded-xl px-6 py-3 shadow-lg shadow-blue-500/20 transform hover:-translate-y-1 transition-all duration-300 active:translate-y-0 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0;
+  }
+
+  /* Decorative glowing orb */
+  .glow-orb {
+    @apply absolute w-32 h-32 bg-blue-500/20 rounded-full blur-3xl -top-10 -right-10 pointer-events-none;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+  }
+}
+
+/* Micro-animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 15px rgba(239, 68, 68, 0); }
+  100% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s infinite cubic-bezier(0.66, 0, 0, 1);
+}
+
+/* Professional Map GeoJSON glowing path */
+.path-glow {
+  filter: drop-shadow(0 0 10px currentColor);
+}
+
+.leaflet-popup-content-wrapper {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.leaflet-popup-tip {
+  display: none !important;
+}
